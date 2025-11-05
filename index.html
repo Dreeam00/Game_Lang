@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CodeWisp MODOKI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/codemirror.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.5/mode/javascript/javascript.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div id="preview-container" class="panel">
+                <h2>Preview</h2>
+                <canvas id="game-canvas" width="512" height="512"></canvas>
+            </div>
+            <div id="textures-container" class="panel">
+                <h2>Textures</h2>
+                <div id="texture-list"></div>
+                <button id="add-texture-btn">Add Texture</button>
+            </div>
+        </div>
+        <div id="code-container" class="panel">
+            <h2>Code</h2>
+            <textarea id="code-editor"></textarea>
+        </div>
+        <div id="reference-container" class="panel">
+            <h2>Reference</h2>
+            <div id="reference-content"></div>
+        </div>
+    </div>
+
+    <div id="add-texture-modal" class="modal">
+        <div class="modal-content">
+            <h2>Add Texture</h2>
+            <label for="texture-name">Name:</label>
+            <input type="text" id="texture-name" name="texture-name">
+            <label for="texture-image">Image:</label>
+            <input type="file" id="texture-image" name="texture-image" accept="image/*">
+            <button id="save-texture-btn">Save</button>
+            <button id="cancel-texture-btn">Cancel</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+<script src="ui.js" charset="UTF-8"></script>
+</body>
+</html>
